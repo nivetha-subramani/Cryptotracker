@@ -1,0 +1,40 @@
+.news-ticker-container {
+  width: 100%;
+  overflow: hidden;
+  background: #222;
+  color: white;
+  padding: 10px 0;
+  position: relative;
+}
+
+.news-ticker {
+  display: inline-block;
+  white-space: nowrap;
+  min-width: 200%; /* Ensures extra scrolling space */
+  animation: ticker 90s linear infinite; /* Slower speed */
+}
+
+.news-item {
+  display: inline-block;
+  padding: 0 50px;
+  font-size: 18px;
+}
+
+.news-item a {
+  color: #00d4ff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.news-item a:hover {
+  text-decoration: underline;
+}
+
+@keyframes ticker {
+  0% {
+    transform: translateX(100%);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
